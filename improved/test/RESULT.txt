@@ -1,0 +1,80 @@
+Tests on made-up files (header line MADE UP, FOR EXECUTION ONLY). Verdicts only.
+passed	estimator finishes (with and without covariates)
+passed	balanced-panel rule drops the planted unit with a gap
+passed	units treated in the first period are dropped
+passed	no-covariate ATT(g,t) equals the hand difference of mean changes
+passed	planted effect inside the 95 percent interval (doubly robust)
+passed	bootstrap standard error within 15 percent of the analytic one
+passed	balance=False keeps the unit with a gap and runs
+passed	event-study aggregation with balance_e runs
+passed	bootstrap clustered by a group id runs
+passed	agrees with R did: control nevertreated, method dr, base universal, covariates 1: same cells
+passed	agrees with R did: control nevertreated, method dr, base universal, covariates 1: ATT(g,t)
+passed	agrees with R did: control nevertreated, method dr, base universal, covariates 1: ATT(g,t) standard errors
+passed	agrees with R did: control nevertreated, method dr, base universal, covariates 1: simple aggregate and its standard error
+passed	agrees with R did: control nevertreated, method dr, base universal, covariates 1: event-study aggregate and standard errors
+passed	agrees with R did: control nevertreated, method dr, base universal, covariates 1: same number of units kept
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 1: same cells
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 1: ATT(g,t)
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 1: ATT(g,t) standard errors
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 1: simple aggregate and its standard error
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 1: event-study aggregate and standard errors
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 1: same number of units kept
+passed	agrees with R did: control nevertreated, method reg, base varying, covariates 1: same cells
+passed	agrees with R did: control nevertreated, method reg, base varying, covariates 1: ATT(g,t)
+passed	agrees with R did: control nevertreated, method reg, base varying, covariates 1: ATT(g,t) standard errors
+passed	agrees with R did: control nevertreated, method reg, base varying, covariates 1: simple aggregate and its standard error
+passed	agrees with R did: control nevertreated, method reg, base varying, covariates 1: event-study aggregate and standard errors
+passed	agrees with R did: control nevertreated, method reg, base varying, covariates 1: same number of units kept
+passed	agrees with R did: control nevertreated, method ipw, base varying, covariates 1: same cells
+passed	agrees with R did: control nevertreated, method ipw, base varying, covariates 1: ATT(g,t)
+passed	agrees with R did: control nevertreated, method ipw, base varying, covariates 1: ATT(g,t) standard errors
+passed	agrees with R did: control nevertreated, method ipw, base varying, covariates 1: simple aggregate and its standard error
+passed	agrees with R did: control nevertreated, method ipw, base varying, covariates 1: event-study aggregate and standard errors
+passed	agrees with R did: control nevertreated, method ipw, base varying, covariates 1: same number of units kept
+passed	agrees with R did: control notyettreated, method dr, base varying, covariates 1: same cells
+passed	agrees with R did: control notyettreated, method dr, base varying, covariates 1: ATT(g,t)
+passed	agrees with R did: control notyettreated, method dr, base varying, covariates 1: ATT(g,t) standard errors
+passed	agrees with R did: control notyettreated, method dr, base varying, covariates 1: simple aggregate and its standard error
+passed	agrees with R did: control notyettreated, method dr, base varying, covariates 1: event-study aggregate and standard errors
+passed	agrees with R did: control notyettreated, method dr, base varying, covariates 1: same number of units kept
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 0: same cells
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 0: ATT(g,t)
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 0: ATT(g,t) standard errors
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 0: simple aggregate and its standard error
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 0: event-study aggregate and standard errors
+passed	agrees with R did: control nevertreated, method dr, base varying, covariates 0: same number of units kept
+passed	treatment: one row per planted treated county, cancelled projects not counted
+passed	treatment: first activation quarter as planted
+passed	treatment: Big Tech flag as planted (subsidiary names matched)
+passed	treatment: clustered-entry flag as planted
+passed	outcomes: only county private rows kept, unknown-county code dropped
+passed	outcomes: not-disclosed cell becomes missing
+passed	outcomes: all six outcome columns built
+passed	covariates: six columns, no missing
+passed	table 3: six rows with finite estimates
+passed	table 3: planted employment effect inside the 95 percent interval
+passed	table 3: county with a not-disclosed quarter dropped by the balanced-panel rule
+passed	splits: Big Tech, metro, cohort and clustering run
+passed	splits: treated counts of each pair add up to the baseline
+passed	table 3 with bootstrap standard errors runs
+passed	switch table3.py --common-sample runs
+passed	switch table3.py --no-covariates runs
+passed	switch table3.py --control notyet runs
+passed	switch table3.py --method reg runs
+passed	switch table3.py --method ipw runs
+passed	switch table3.py --metro-controls same with --splits runs
+passed	switch dc_treatment.py --tie-rule largest runs
+passed	switch dc_outcomes.py --employment month3 runs
+passed	switch dc_outcomes.py --permits-transform log runs
+passed	switch dc_outcomes.py --annual-rule interpolate runs
+passed	second check: QCEW yearly-archive column name is read
+passed	second check: establishment count of a not-disclosed cell is kept
+passed	second check: a '#' inside a facility name does not cut the record
+passed	second check: dates written in two forms are both read
+passed	second check: a county with an undated active facility is not a control
+passed	second check: unused facility rows are counted in the log
+passed	second check: switch --undated control runs
+passed	second check: switches --statuses and --last-quarter change the counties counted
+passed	second check: a unit with no outcome at all is counted as dropped
+78 of 78 passed

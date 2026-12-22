@@ -1,0 +1,95 @@
+Arithmetic checks on numbers printed in the paper. PDF p. n = page n of the working paper's PDF.
+verdict	what	printed	computed	page
+agrees	Table 3 Log Employment: 95 percent interval	printed 0.0149 to 0.0542	computed 0.0149 to 0.0541	PDF p. 27
+agrees	Table 3 Log Employment: stars from the normal p-value	printed ***	computed ***	PDF p. 27
+agrees	Table 3 Log Total Wages: 95 percent interval	printed 0.0268 to 0.0723	computed 0.0269 to 0.0723	PDF p. 27
+agrees	Table 3 Log Total Wages: stars from the normal p-value	printed ***	computed ***	PDF p. 27
+agrees	Table 3 Log Establishments: 95 percent interval	printed 0.0246 to 0.0689	computed 0.0246 to 0.0688	PDF p. 27
+agrees	Table 3 Log Establishments: stars from the normal p-value	printed ***	computed ***	PDF p. 27
+agrees	Table 3 Log Median HH Income: 95 percent interval	printed 0.0093 to 0.0285	computed 0.0093 to 0.0285	PDF p. 27
+agrees	Table 3 Log Median HH Income: stars from the normal p-value	printed ***	computed ***	PDF p. 27
+agrees	Table 3 Unemployment Rate: 95 percent interval	printed -0.3409 to 0.2777	computed -0.3409 to 0.2777	PDF p. 27
+agrees	Table 3 Unemployment Rate: stars from the normal p-value	printed none	computed none	PDF p. 27
+agrees	Table 3 Log Building Permits: 95 percent interval	printed 0.0708 to 0.2519	computed 0.0707 to 0.2519	PDF p. 27
+agrees	Table 3 Log Building Permits: stars from the normal p-value	printed ***	computed ***	PDF p. 27
+agrees	Table A1 Log Employment: 95 percent interval	printed 0.0083 to 0.0552	computed 0.0082 to 0.0552	PDF p. 46
+agrees	Table A1 Log Employment: stars from the normal p-value	printed ***	computed ***	PDF p. 46
+agrees	Table A1 Log Total Wages: 95 percent interval	printed 0.0179 to 0.0692	computed 0.0179 to 0.0693	PDF p. 46
+agrees	Table A1 Log Total Wages: stars from the normal p-value	printed ***	computed ***	PDF p. 46
+agrees	Table A1 Log Establishments: 95 percent interval	printed 0.0233 to 0.0711	computed 0.0233 to 0.0711	PDF p. 46
+agrees	Table A1 Log Establishments: stars from the normal p-value	printed ***	computed ***	PDF p. 46
+agrees	Table A1 Log Median HH Income: 95 percent interval	printed 0.0081 to 0.0288	computed 0.0080 to 0.0288	PDF p. 46
+agrees	Table A1 Log Median HH Income: stars from the normal p-value	printed ***	computed ***	PDF p. 46
+agrees	Table A1 Unemployment Rate: 95 percent interval	printed -0.4038 to 0.191	computed -0.4039 to 0.1911	PDF p. 46
+agrees	Table A1 Unemployment Rate: stars from the normal p-value	printed none	computed none	PDF p. 46
+agrees	Table A1 Log Building Permits: 95 percent interval	printed 0.057 to 0.2521	computed 0.0570 to 0.2522	PDF p. 46
+agrees	Table A1 Log Building Permits: stars from the normal p-value	printed ***	computed ***	PDF p. 46
+agrees	Table B1 Log Employment: 95 percent interval	printed 0.0133 to 0.0548	computed 0.0132 to 0.0548	PDF p. 48
+agrees	Table B1 Log Employment: stars from the normal p-value	printed ***	computed ***	PDF p. 48
+agrees	Table B1 Log Total Wages: 95 percent interval	printed 0.0254 to 0.072	computed 0.0254 to 0.0720	PDF p. 48
+agrees	Table B1 Log Total Wages: stars from the normal p-value	printed ***	computed ***	PDF p. 48
+agrees	Table B1 Log Establishments: 95 percent interval	printed 0.024 to 0.0681	computed 0.0240 to 0.0682	PDF p. 48
+agrees	Table B1 Log Establishments: stars from the normal p-value	printed ***	computed ***	PDF p. 48
+agrees	Table B1 Log Median HH Income: 95 percent interval	printed 0.0094 to 0.0278	computed 0.0094 to 0.0278	PDF p. 48
+agrees	Table B1 Log Median HH Income: stars from the normal p-value	printed ***	computed ***	PDF p. 48
+agrees	Table B1 Unemployment Rate: 95 percent interval	printed -0.3364 to 0.2669	computed -0.3363 to 0.2669	PDF p. 48
+agrees	Table B1 Unemployment Rate: stars from the normal p-value	printed none	computed none	PDF p. 48
+agrees	Table B1 Log Building Permits: 95 percent interval	printed 0.0575 to 0.2566	computed 0.0575 to 0.2567	PDF p. 48
+agrees	Table B1 Log Building Permits: stars from the normal p-value	printed ***	computed ***	PDF p. 48
+agrees	text against Table 3, employment: coefficient (SE)	printed 0.035 (0.01)	computed 0.035 (0.01)	PDF p. 16
+agrees	text against Table 3, wages: coefficient (SE)	printed 0.05 (0.012)	computed 0.05 (0.012)	PDF p. 16
+agrees	text against Table 3, establishments: coefficient (SE)	printed 0.047 (0.011)	computed 0.047 (0.011)	PDF p. 16
+agrees	text against Table 3, median household income: coefficient (SE)	printed 0.019 (0.005)	computed 0.019 (0.005)	PDF p. 16
+agrees	text against Table 3, building permits: coefficient (SE)	printed 0.161 (0.046)	computed 0.161 (0.046)	PDF p. 16
+agrees	percent for employment: printed against 100 times b	printed 3.5	computed 3.5	PDF p. 1
+agrees	percent for employment: printed against exp(b) - 1	printed 3.5	computed 3.5	PDF p. 1
+agrees	percent for wages: printed against 100 times b	printed 5.0	computed 5.0	PDF p. 1
+DIFFERS	percent for wages: printed against exp(b) - 1	printed 5.0	computed 5.1	PDF p. 1
+agrees	percent for establishments: printed against 100 times b	printed 4.7	computed 4.7	PDF p. 1
+DIFFERS	percent for establishments: printed against exp(b) - 1	printed 4.7	computed 4.8	PDF p. 1
+agrees	percent for median household income: printed against 100 times b	printed 1.9	computed 1.9	PDF p. 1
+agrees	percent for median household income: printed against exp(b) - 1	printed 1.9	computed 1.9	PDF p. 1
+agrees	percent for building permits: printed against 100 times b	printed 16	computed 16.0	PDF p. 16
+DIFFERS	percent for building permits: printed against exp(b) - 1	printed 16	computed 18.0	PDF p. 16
+agrees	text against table, employment, Big Tech	printed 0.04 (0.024)	computed 0.04 (0.024)	PDF p. 16
+agrees	text against table, employment, non-Big Tech	printed 0.036 (0.012)	computed 0.036 (0.012)	PDF p. 16
+agrees	text against table, employment, metro	printed 0.041 (0.01)	computed 0.041 (0.01)	PDF p. 17
+agrees	text against table, employment, non-metro	printed 0.001 (0.032)	computed 0.001 (0.032)	PDF p. 17
+agrees	text against table, employment, pre-2010	printed 0.033 (0.014)	computed 0.033 (0.014)	PDF p. 17
+agrees	text against table, employment, 2010-2019	printed 0.05 (0.015)	computed 0.05 (0.015)	PDF p. 17
+agrees	text against table, employment, post-2020	printed 0.007 (0.007)	computed 0.007 (0.007)	PDF p. 17
+agrees	Table 7 employment, clustered: percent against 100 times b	printed 4.3	computed 4.3	PDF p. 18
+agrees	Table 7 employment, isolated: percent against 100 times b	printed 3.6	computed 3.6	PDF p. 18
+agrees	Table 4: Big Tech plus non-Big Tech treated counties against Table 3	printed 301	computed 301	PDF p. 27
+agrees	Table 5: metro plus non-metro treated counties against Table 3	printed 301	computed 301	PDF p. 28
+agrees	Table 6: three cohorts against Table 3	printed 301	computed 301	PDF p. 28
+DIFFERS	Table 7: isolated plus clustered against Table 3	printed 301	computed 206	PDF p. 29
+agrees	Table 7: isolated share of 206 (Figure 3 note)	printed 57.3%	computed 57.3%	PDF p. 32
+agrees	Figure 2 note: metro share of 442	printed 79%	computed 79%	PDF p. 31
+DIFFERS	Table 1: metro share of treated (78.1 percent) against Figure 2 (348 of 442)	printed 78.1%	computed 78.7%	PDF p. 26
+agrees	Table 1: Big Tech share 15.4 percent of 447 treated, in counties	printed Table 4: 69	computed 68.8	PDF p. 26
+DIFFERS	Table 5: metro share of the 301 estimated against Table 1 (78.1 percent)	printed 78.1%	computed 69.1%	PDF p. 28
+DIFFERS	Table 4: Big Tech share of the 301 estimated against Table 1 (15.4 percent)	printed 15.4%	computed 22.9%	PDF p. 27
+agrees	Quarters 2000Q2 to 2024Q4	printed 99	computed 99	PDF p. 11
+note	Treated counties	Table 1 has 447 (PDF p. 11); Tables 3, 4, 5, 6 and B1 have 301; Table 7 has 206; Figure 2 has 442 as of 2024Q4; Table A1 has 280 with 803 adjacent controls while its text says 880 (PDF p. 46). The one stated rule is the balanced-panel drop (PDF p. 13).	PDF p. 11
+note	Who is dropped	Big Tech: 69 of 301 kept equals 15.4 percent of 447 (consistent with every Big Tech county kept); metro 208 of 301 against 78.1 percent of 447 (about 349): the drop rule removes metro and non-Big Tech counties more than others. Table 6 puts 212 of 301 in the post-2020 cohort while Table 1 gives a median entry year of 2016 for 447.	PDF p. 26
+note	Controls and the county lists	The paper counts 447 + 2,846 = 3,293 counties. The 2020 Census Gazetteer has 3,143 counties in the states and DC, 3,221 with Puerto Rico. Which other codes are in is not stated.	PDF p. 11
+note	Metro controls	Table 1 gives 1.7 percent metro among 2,846 controls (about 48) and 78.1 percent of 447 treated (about 349): about 397 metro counties. The OMB list of July 2023 has 1,186 metropolitan counties without Puerto Rico (inputs/SOURCES.tsv). The metro status of the controls in the paper is not explained by that list.	PDF p. 26
+note	Adjacent-county design	The text of Appendix A has 102 treated and 880 control counties, the note of Table A1 280 and 803.	PDF p. 46
+agrees	Table 1 Log Employment: difference against treated minus control mean	printed 2.22	computed 2.26	PDF p. 26
+agrees	Table 1 Log Total Wages: difference against treated minus control mean	printed 2.44	computed 2.40	PDF p. 26
+agrees	Table 1 Log Establishments: difference against treated minus control mean	printed 1.96	computed 1.96	PDF p. 26
+agrees	Table 1 Median HH Income: difference against treated minus control mean	printed 10290	computed 10290.00	PDF p. 26
+agrees	Table 1 Unemployment Rate: difference against treated minus control mean	printed -0.4	computed -0.40	PDF p. 26
+agrees	Table 1 Building Permits: difference against treated minus control mean	printed 1452	computed 1452.00	PDF p. 26
+agrees	Table 1 Residential price: difference against treated minus control mean	printed 7.64	computed 7.60	PDF p. 26
+agrees	Table 1 Commercial price: difference against treated minus control mean	printed 5.39	computed 5.40	PDF p. 26
+agrees	Table 1 Industrial price: difference against treated minus control mean	printed 5.95	computed 5.90	PDF p. 26
+agrees	Table 1 Total price: difference against treated minus control mean	printed 8.41	computed 8.40	PDF p. 26
+agrees	Table 1 Population (000s): difference against treated minus control mean	printed 384.6	computed 384.50	PDF p. 26
+agrees	Table 1 Population density: difference against treated minus control mean	printed 841.0	computed 841.00	PDF p. 26
+agrees	Table 1 Metro County: difference against treated minus control mean	printed 76.4	computed 76.40	PDF p. 26
+agrees	100 MW for a year, in MWh	printed 876,000	computed 876,000	PDF p. 9
+agrees	10 MW at 50 percent for a year, in GWh	printed 44	computed 43.8	PDF p. 14
+agrees	44 GWh as a share of 3,600 GWh	printed 1.2%	computed 1.22%	PDF p. 14
+80 agree, 7 differ, 5 notes

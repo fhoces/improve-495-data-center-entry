@@ -1,0 +1,8 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+# made-up test files (the tests write them to a temporary folder and delete them)
+improved/test/made-up/
+improved/test/tmp*/

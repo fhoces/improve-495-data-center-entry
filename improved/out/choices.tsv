@@ -1,0 +1,41 @@
+choice	options	chosen	why	place in the paper
+software	R package did; Stata csdid; our Python	our Python (code/cs_did.py), checked against the R package did on made-up panels (test/RESULT.txt)	runs without a licence; the paper names no software	none
+estimator variant with covariates	doubly robust; outcome regression; inverse probability weighting	doubly robust (switch --method)	the default of the R package did; the paper says only that covariates are included 'to improve precision'	PDF p. 12
+control group	never treated; not yet treated	never treated (switch --control notyet for Appendix B)	main specification	PDF pp. 11-12; Appendix B PDF p. 48
+base period	varying; universal	universal (switch in cs_did.att_gt)	event studies take e = -1 as the reference; post-treatment cells use g - 1 either way, so Table 3 does not depend on it	PDF p. 13
+aggregation of ATT(g,t)	simple (group-size weights over post cells); group; calendar	simple	the paper says the weights follow the share of observations in each group and time cell	PDF p. 12
+standard errors	multiplier bootstrap (1000 draws, clustered by county); analytic from the influence function	bootstrap (switch --se analytic)	the default of the R package did; not stated; the printed intervals equal ATT +/- 1.96 SE (out/checks.txt), a pointwise normal interval	PDF p. 27
+balanced panel	drop counties with a missing outcome in any quarter; keep unbalanced counties	drop (cs_did.prepare_panel balance=True)	the paper says that some counties are dropped by the estimator so that the panels are balanced. The R package did prints a message of this kind when it balances a panel (seen in the oracle test)	PDF p. 13
+one sample for all outcomes or one per outcome	balanced panel of each outcome; counties complete in all six	per outcome (switch --common-sample)	Table 3 prints one count, 301, for all six rows; a common sample would give that; not stated	PDF p. 27
+counties treated in or before the first quarter	drop; keep	drop	no pre-period to compare with; the R package did drops them; entry years start in the 1990s	PDF p. 15
+first activation after the last quarter	never treated; drop	never treated	as the R package did does	none
+facility statuses counted as activated	active only; active plus any facility with an activation date	active only (switch --statuses)	statuses listed: active, announced, under construction, canceled; activation of a facility not active is not defined	PDF p. 9
+activation date field	the licensed file's field	switch --col-date	the Aterio column names are not known here	PDF p. 9
+several facilities in the first quarter	Big Tech if any is; the largest decides	any (switch --tie-rule largest)	not stated	PDF pp. 9-10
+Big Tech names	the six names only; with subsidiaries and former names	with subsidiaries (Amazon Web Services, Vadata, Alphabet, Azure, Facebook)	operator names in a commercial file often carry the subsidiary	PDF pp. 9-10, 13
+first-entry capacity	sum over first-quarter facilities; largest	sum (with --tie-rule any)	not stated; used only in Appendix C	PDF p. 10
+clustered entry	other facilities activated within 20 quarters after the first quarter; with or without a full five-year window	any later facility within 20 quarters; the full-window flag is written but not used	Table 7 has 206 treated counties, not 301; no stated rule gives 206	PDF pp. 18, 32
+entry cohort	calendar year of the first activation quarter	pre-2010, 2010-2019, post-2020	stated	PDF p. 10
+QCEW rows	county level, private ownership, all industries	agglvl_code 71, own_code 5, industry_code 10	the paper describes total private employment and wages in logs	PDF p. 10
+quarterly employment	mean of the three monthly levels; third month	mean (switch --employment month3)	not stated	PDF p. 10
+QCEW cells not disclosed or zero	missing; zero	missing for employment and wages (the county then leaves the balanced panel of these outcomes); the establishment count is kept	log of zero is undefined; not-disclosed cells carry zeros for employment and wages, and a published count of establishments (corrected 2026-12-22)	none
+annual series in a quarterly panel (SAIPE, permits)	the annual value in each quarter; linear interpolation from mid-year (second quarter) values	each quarter (switch --annual-rule interpolate)	not stated	PDF p. 10
+building permits transform	log(1 + x); log x with zeros missing	log(1 + x) (switch --permits-transform log)	counties with no permits in a year would otherwise leave the balanced panel	PDF p. 16
+unemployment rate	LAUS monthly rate, quarterly mean, in percent	quarterly mean in percent	the effect is described in percentage points	PDF p. 16
+covariate year	one fixed year; varying	one year, set by --year-code (we suggest 2000, the first year of the panel, from the 2000 to 2010 intercensal files)	covariates are 'slow-moving'; the year and file are not stated; the R package did uses time-invariant covariates	PDF p. 12
+percent white	white alone; non-Hispanic white	white alone (WA_MALE + WA_FEMALE)	not stated	PDF p. 12
+age groups	AGEGRP 5 to 8 for 20 to 39; 9 to 13 for 40 to 64	as stated	five-year groups of the Census estimates	PDF p. 12
+land area	Census Gazetteer ALAND in square km; other vintages	Gazetteer 2020	not stated	PDF p. 12
+county boundary changes	crosswalk; let them fall out	no crosswalk: counties whose code changes (Connecticut planning regions, some Virginia and Alaska areas) leave the balanced panel	not stated	none
+metro status	OMB delineation vintage	a tidy file made from the delineation the user chooses (README); we suggest the 2023 list	the vintage is not stated	PDF pp. 10, 13
+controls in the splits	all never-treated counties; same-status controls for the metro split	all (switch --metro-controls same)	the paper's wording on separate estimation for each group does not say which controls	PDF p. 13
+propensity score trimming	drop controls with a score at or above 0.995; none	0.995	the default of the DRDID package used by the R package did	none
+logit iterations	up to 25 Newton steps	25	as R's glm	none
+event-study window	e from -12 to 12; balanced in e or not	-12 to 12, not balanced in e	stated window; balance in e not stated	PDF p. 13
+electricity part (Table 8, Figure 17)	code it; leave it	left as a last tier	off the chain of the main output	PDF p. 29
+adjacent-county design (Appendix A)	code it; leave it	left	a robustness check, off the chain of the main output	PDF p. 46
+sample window	2000Q2 to 2024Q4	as stated (switches --first, --last)	stated	PDF p. 11
+facility counted as activated but with no usable date	leave the county out; keep it as a control	leave out, when the county has no dated facility (switch --undated control)	the controls are counties that never host a data center; not stated (added 2026-12-22)	PDF p. 11
+other facilities activated in the first quarter itself	count as additional entry; not counted	not counted	not stated; affects Table 7 only (added 2026-12-22)	PDF p. 18
+which county codes are in the panel	states and DC; with Puerto Rico and other codes	every QCEW county code except unknown-county codes (ending in 999); codes with no covariates then leave the estimation	the paper counts 3,293 counties, more than the 3,143 of the states and DC; not stated (added 2026-12-22)	PDF p. 11
+seasonal adjustment and prices	series as published; adjusted for season or deflated	as published	not stated; a national deflator would cancel in logs, a county's own seasonal pattern would not (added 2026-12-22)	none
